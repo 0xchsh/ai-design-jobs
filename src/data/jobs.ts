@@ -7,7 +7,7 @@ export type Job = {
   postedAt: string;
 };
 
-// Auto-updated by scraper — 2026-12-18
+// Auto-updated by scraper — 2026-12-19
 export const jobs: Job[] = [
   // ── Abridge ────────────────────────────────────────────────
   {
@@ -27,134 +27,30 @@ export const jobs: Job[] = [
     postedAt: "2025-09-02T22:25:07.056+00:00",
   },
 
-  // ── Actcareers ─────────────────────────────────────────────
+  // ── Addepar1 ───────────────────────────────────────────────
   {
-    title: "AI Phone - Product Designer",
-    company: "Actcareers",
-    location: "Taipei, Taiwan | China | United States",
-    url: "https://jobs.ashbyhq.com/actcareers/dfbe2350-393b-4940-979a-c1e7c683f472",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:32:36.684+00:00",
+    title: "Creative Designer",
+    company: "Addepar1",
+    location: "Remote, USA",
+    url: "https://job-boards.greenhouse.io/addepar1/jobs/8959984002",
+    department: "",
+    postedAt: "2026-11-30T13:24:30-05:00",
   },
   {
-    title: "Brand Identity Designer",
-    company: "Actcareers",
-    location: "United States",
-    url: "https://jobs.ashbyhq.com/actcareers/7829ba57-c304-4ca3-9dd5-86a4136868b3",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:34:04.097+00:00",
+    title: "Product Design Intern - Summer 2027",
+    company: "Addepar1",
+    location: "New York, NY",
+    url: "https://job-boards.greenhouse.io/addepar1/jobs/8927595002",
+    department: "",
+    postedAt: "2026-11-10T11:19:26-05:00",
   },
   {
-    title: "Creative Director",
-    company: "Actcareers",
-    location: "New York, United States",
-    url: "https://jobs.ashbyhq.com/actcareers/f5bf9e07-5cc8-4c1b-8714-496fef3f90b9",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:35:03.687+00:00",
-  },
-  {
-    title: "Head of Design",
-    company: "Actcareers",
-    location: "United States",
-    url: "https://jobs.ashbyhq.com/actcareers/4235876a-6b51-4e4f-b658-6fca20ff06cb",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:32:49.169+00:00",
-  },
-  {
-    title: "Interaction Designer, HCI",
-    company: "Actcareers",
-    location: "United States",
-    url: "https://jobs.ashbyhq.com/actcareers/3b664a5b-d0fc-4b8c-8bf2-b1656c363b29",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:34:22.701+00:00",
-  },
-  {
-    title: "Lead Brand Designer",
-    company: "Actcareers",
-    location: "United States",
-    url: "https://jobs.ashbyhq.com/actcareers/cc1dee5e-62a5-4058-a3fd-832c0e9bb7e0",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:34:02.297+00:00",
-  },
-  {
-    title: "Lead Graphic Designer",
-    company: "Actcareers",
-    location: "New York, United States",
-    url: "https://jobs.ashbyhq.com/actcareers/8de7f80b-55fb-4ab0-9b39-1b06d9be033e",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:35:02.292+00:00",
-  },
-  {
-    title: "Lead UX Designer",
-    company: "Actcareers",
-    location: "United States | Switzerland",
-    url: "https://jobs.ashbyhq.com/actcareers/fb92928d-a488-4073-a340-b7cf3b85f4aa",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:34:27.569+00:00",
-  },
-  {
-    title: "Motion Designer (UX/Interface)",
-    company: "Actcareers",
-    location: "New York, United States",
-    url: "https://jobs.ashbyhq.com/actcareers/c8a45923-af0f-4570-a53d-7edac286a02d",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:34:19.718+00:00",
-  },
-  {
-    title: "Product Designer (UX), HCI",
-    company: "Actcareers",
-    location: "United States",
-    url: "https://jobs.ashbyhq.com/actcareers/5c1813c0-6ea1-4b0a-b0f5-1616dfa66f67",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:34:11.383+00:00",
-  },
-  {
-    title: "Senior Brand Designer",
-    company: "Actcareers",
-    location: "United States",
-    url: "https://jobs.ashbyhq.com/actcareers/ece211c9-6493-4300-b2c0-fded15aa2749",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:33:47.903+00:00",
-  },
-  {
-    title: "Senior Designer",
-    company: "Actcareers",
-    location: "United States",
-    url: "https://jobs.ashbyhq.com/actcareers/d1a82aff-e55b-467c-b9f9-bff79055052b",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:33:45.280+00:00",
-  },
-  {
-    title: "Senior Graphic Designer",
-    company: "Actcareers",
-    location: "New York, United States",
-    url: "https://jobs.ashbyhq.com/actcareers/b5fbf248-3c47-4a25-9dd6-4c99fc06e7d6",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:35:00.913+00:00",
-  },
-  {
-    title: "UX Designer",
-    company: "Actcareers",
-    location: "United States",
-    url: "https://jobs.ashbyhq.com/actcareers/74f7575f-9515-4b5c-a75f-39f08050a40c",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:34:44.797+00:00",
-  },
-  {
-    title: "UX Designer, AI App",
-    company: "Actcareers",
-    location: "Austria | New York, United States",
-    url: "https://jobs.ashbyhq.com/actcareers/3d7f263c-cab4-49dd-a473-8859d21facce",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:34:34.001+00:00",
-  },
-  {
-    title: "Visual Designer",
-    company: "Actcareers",
-    location: "New York, United States",
-    url: "https://jobs.ashbyhq.com/actcareers/ad0cb479-f828-459e-80f8-935e2e300ca4",
-    department: "Act Design",
-    postedAt: "2026-12-14T07:35:07.733+00:00",
+    title: "Staff Product Designer, Advisor Experience",
+    company: "Addepar1",
+    location: "Remote, USA",
+    url: "https://job-boards.greenhouse.io/addepar1/jobs/8951132002",
+    department: "",
+    postedAt: "2026-11-20T13:10:03-05:00",
   },
 
   // ── Aegis ──────────────────────────────────────────────────
@@ -185,40 +81,6 @@ export const jobs: Job[] = [
     url: "https://jobs.lever.co/agtonomy/aaf2568b-e3e4-49e9-8ca5-57f6a534e5ab",
     department: "Design",
     postedAt: "2026-11-09T21:20:27.022Z",
-  },
-
-  // ── Air ────────────────────────────────────────────────────
-  {
-    title: "Forward Deployed UX Designer",
-    company: "Air",
-    location: "Arlington, Virginia, United States; Pittsburgh, Pennsylvania, United States; Remote; San Francisco, California, United States",
-    url: "https://job-boards.greenhouse.io/air/jobs/4472587009",
-    department: "",
-    postedAt: "2026-10-29T12:14:53-04:00",
-  },
-  {
-    title: "Senior Product Designer",
-    company: "Air",
-    location: "Pittsburgh, Pennsylvania, United States",
-    url: "https://job-boards.greenhouse.io/air/jobs/4195630009",
-    department: "",
-    postedAt: "2026-03-25T15:05:57-04:00",
-  },
-  {
-    title: "Senior UX Researcher",
-    company: "Air",
-    location: "Pittsburgh, Pennsylvania, United States",
-    url: "https://job-boards.greenhouse.io/air/jobs/4544814009",
-    department: "",
-    postedAt: "2026-12-09T13:27:13-05:00",
-  },
-  {
-    title: "Vice President of Design ",
-    company: "Air",
-    location: "Arlington, Virginia, United States; Pittsburgh, Pennsylvania, United States; Remote; San Francisco, California, United States",
-    url: "https://job-boards.greenhouse.io/air/jobs/4422066009",
-    department: "",
-    postedAt: "2026-09-27T17:09:01-04:00",
   },
 
   // ── Airwallex ──────────────────────────────────────────────
@@ -287,24 +149,6 @@ export const jobs: Job[] = [
     url: "https://jobs.ashbyhq.com/aleroy/70a77f81-d2fa-4096-bac8-91f04336d0c0",
     department: "Product",
     postedAt: "2026-12-16T07:26:49.750+00:00",
-  },
-
-  // ── Alphasense ─────────────────────────────────────────────
-  {
-    title: "Director, Product Design (AI Experience)",
-    company: "Alphasense",
-    location: "New York, New York, United States; Remote - United States",
-    url: "https://job-boards.greenhouse.io/alphasense/jobs/8678097002",
-    department: "",
-    postedAt: "2026-08-04T17:53:51-04:00",
-  },
-  {
-    title: "Senior/Staff Product Designer",
-    company: "Alphasense",
-    location: "New York, New York, United States; Remote - United States",
-    url: "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
-    department: "",
-    postedAt: "2026-04-29T17:40:27-04:00",
   },
 
   // ── Anthropic ──────────────────────────────────────────────
@@ -467,34 +311,6 @@ export const jobs: Job[] = [
     postedAt: "2026-11-23T21:29:29.399+00:00",
   },
 
-  // ── Appfolio ───────────────────────────────────────────────
-  {
-    title: "Sr. User Experience Designer",
-    company: "Appfolio",
-    location: "Office Hub - Santa Barbara",
-    url: "https://jobs.ashbyhq.com/appfolio/53694edf-d299-4d8a-b0ce-ae1ae9819b66",
-    department: "Product Management",
-    postedAt: "2026-10-28T22:52:14.453+00:00",
-  },
-  {
-    title: "User Experience Designer",
-    company: "Appfolio",
-    location: "Office Hub - Santa Barbara",
-    url: "https://jobs.ashbyhq.com/appfolio/7b025695-ca2a-476c-9558-cfd1714b7d4b",
-    department: "Product Management",
-    postedAt: "2026-10-15T18:12:35.563+00:00",
-  },
-
-  // ── Arca ───────────────────────────────────────────────────
-  {
-    title: "Lead Product Designer",
-    company: "Arca",
-    location: "New York",
-    url: "https://jobs.ashbyhq.com/arca/6ef4480b-6aeb-4acb-87fc-f88675b41baa",
-    department: "Technology",
-    postedAt: "2026-10-20T00:25:34.614+00:00",
-  },
-
   // ── Asana ──────────────────────────────────────────────────
   {
     title: "Head of Content Design",
@@ -647,6 +463,56 @@ export const jobs: Job[] = [
     postedAt: "2026-11-06T01:22:09.803+00:00",
   },
 
+  // ── Bjakcareer ─────────────────────────────────────────────
+  {
+    title: "Lead Brand Designer",
+    company: "Bjakcareer",
+    location: "Malaysia | United States | Switzerland",
+    url: "https://jobs.ashbyhq.com/bjakcareer/7bb889c3-1ab8-472d-aec5-30a02e33299b",
+    department: "Creative/Marketing",
+    postedAt: "2026-12-16T03:22:57.114+00:00",
+  },
+  {
+    title: "Malaysia - Creative Director ",
+    company: "Bjakcareer",
+    location: "Malaysia",
+    url: "https://jobs.ashbyhq.com/bjakcareer/1246630e-8bf5-46ec-a01d-902e5f5cbc4f",
+    department: "Creative/Marketing",
+    postedAt: "2026-12-16T03:22:20.874+00:00",
+  },
+  {
+    title: "Mobile UI Designer",
+    company: "Bjakcareer",
+    location: "Malaysia | China | Hong Kong | Philippines | Thailand | Indonesia | United States | Vietnam | Taipei, Taiwan",
+    url: "https://jobs.ashbyhq.com/bjakcareer/3be8dc6d-5c1f-419a-9e71-59b48136b381",
+    department: "Creative/Marketing",
+    postedAt: "2026-12-16T03:28:26.287+00:00",
+  },
+  {
+    title: "Product Designer (UI/UX)",
+    company: "Bjakcareer",
+    location: "Malaysia | Thailand | Philippines | China | Austria | Taipei, Taiwan | Vietnam | United States",
+    url: "https://jobs.ashbyhq.com/bjakcareer/6446849e-5525-45dc-ba30-a4bd05e6226d",
+    department: "Creative/Marketing",
+    postedAt: "2026-12-16T03:26:58.825+00:00",
+  },
+  {
+    title: "Senior Brand Designer ",
+    company: "Bjakcareer",
+    location: "Malaysia",
+    url: "https://jobs.ashbyhq.com/bjakcareer/1810bb90-fe0d-414c-ac13-04dc2e45c6d1",
+    department: "Creative/Marketing",
+    postedAt: "2026-12-16T03:23:00.891+00:00",
+  },
+  {
+    title: "UI Designer - AI Neobank App",
+    company: "Bjakcareer",
+    location: "Thailand | Philippines | Taipei, Taiwan | Malaysia | Vietnam | Hong Kong | Switzerland | China | Indonesia",
+    url: "https://jobs.ashbyhq.com/bjakcareer/443d5d12-8e35-4cad-930f-66d1e5198c14",
+    department: "Creative/Marketing",
+    postedAt: "2026-12-16T03:29:55.031+00:00",
+  },
+
   // ── Braintrust ─────────────────────────────────────────────
   {
     title: "Design Engineer",
@@ -661,15 +527,15 @@ export const jobs: Job[] = [
   {
     title: "Lead Product Designer",
     company: "Braze",
-    location: "Chicago | Toronto | San Francisco | Austin | New York City",
-    url: "https://job-boards.greenhouse.io/braze/jobs/8415037",
+    location: "San Francisco | New York City | Toronto | Austin | Chicago",
+    url: "https://job-boards.greenhouse.io/braze/jobs/8415042",
     department: "",
-    postedAt: "2026-11-30T12:30:29-05:00",
+    postedAt: "2026-11-30T12:30:31-05:00",
   },
   {
     title: "Lead UX Researcher",
     company: "Braze",
-    location: "Austin | New York City | San Francisco",
+    location: "Austin | San Francisco | New York City",
     url: "https://job-boards.greenhouse.io/braze/jobs/8458700",
     department: "",
     postedAt: "2026-12-11T17:54:27-05:00",
@@ -687,10 +553,10 @@ export const jobs: Job[] = [
   {
     title: "Brand Design Manager, Growth",
     company: "Brex",
-    location: "San Francisco, California, United States | New York, New York, United States",
-    url: "https://www.brex.com/careers/8920564002?gh_jid=8920564002",
+    location: "New York, New York, United States | San Francisco, California, United States",
+    url: "https://www.brex.com/careers/8932572002?gh_jid=8932572002",
     department: "",
-    postedAt: "2026-11-05T14:07:25-05:00",
+    postedAt: "2026-11-05T15:14:11-05:00",
   },
   {
     title: "Senior Brand Designer",
@@ -727,10 +593,10 @@ export const jobs: Job[] = [
   {
     title: "Staff Product Designer",
     company: "Brex",
-    location: "San Francisco, California, United States | Seattle, Washington, United States | New York, New York, United States",
-    url: "https://www.brex.com/careers/8777949002?gh_jid=8777949002",
+    location: "New York, New York, United States | San Francisco, California, United States | Seattle, Washington, United States",
+    url: "https://www.brex.com/careers/8777938002?gh_jid=8777938002",
     department: "",
-    postedAt: "2026-09-02T13:29:01-04:00",
+    postedAt: "2026-09-02T13:28:19-04:00",
   },
   {
     title: "Staff Product Designer, AI",
@@ -741,6 +607,16 @@ export const jobs: Job[] = [
     postedAt: "2026-07-08T17:32:08-04:00",
   },
 
+  // ── Bright Machines ────────────────────────────────────────
+  {
+    title: "UX Lead",
+    company: "Bright Machines",
+    location: "Burlingame, California",
+    url: "https://jobs.lever.co/brightmachines/ec401469-93a4-4202-bf93-848136521d29",
+    department: "Product Management",
+    postedAt: "2026-12-17T19:36:12.626Z",
+  },
+
   // ── Build ──────────────────────────────────────────────────
   {
     title: "Design Lead",
@@ -749,6 +625,14 @@ export const jobs: Job[] = [
     url: "https://jobs.ashbyhq.com/build/c6c39b31-7c9e-4ce8-befe-7469b9a1c7e0",
     department: "Product",
     postedAt: "2026-09-14T01:05:37.020+00:00",
+  },
+  {
+    title: "Senior Design Engineer, AEC (Data Centers)",
+    company: "Build",
+    location: "Remote",
+    url: "https://jobs.ashbyhq.com/build/0a5f7753-79a1-4354-a88e-81223c775b94",
+    department: "Domain",
+    postedAt: "2026-12-19T11:02:24.606+00:00",
   },
 
   // ── Calm ───────────────────────────────────────────────────
@@ -895,32 +779,6 @@ export const jobs: Job[] = [
     postedAt: "2026-12-10T16:38:09.811+00:00",
   },
 
-  // ── Coderabbit ─────────────────────────────────────────────
-  {
-    title: "Design Engineer",
-    company: "Coderabbit",
-    location: "San Francisco",
-    url: "https://jobs.ashbyhq.com/coderabbit/bb95e939-0da5-4480-b162-c6ae82db3c12",
-    department: "Product",
-    postedAt: "2026-08-26T20:13:12.519+00:00",
-  },
-  {
-    title: "Senior Product Designer",
-    company: "Coderabbit",
-    location: "San Francisco",
-    url: "https://jobs.ashbyhq.com/coderabbit/9f09f276-c457-435d-90e5-6ff01053ce49",
-    department: "Product",
-    postedAt: "2026-06-04T21:55:23.816+00:00",
-  },
-  {
-    title: "Visual Designer",
-    company: "Coderabbit",
-    location: "San Francisco",
-    url: "https://jobs.ashbyhq.com/coderabbit/246bbcd7-4905-48b9-a20c-942d28d0e77b",
-    department: "Marketing",
-    postedAt: "2026-08-26T20:19:29.419+00:00",
-  },
-
   // ── Coinbase ───────────────────────────────────────────────
   {
     title: "Senior Product Creative Designer",
@@ -991,10 +849,28 @@ export const jobs: Job[] = [
   {
     title: "Web Designer (Contract)",
     company: "ComfyUI",
-    location: "San Francisco Office",
+    location: "Remote",
     url: "https://jobs.ashbyhq.com/comfy-org/389afe05-610b-49cf-a1ee-39340bce666b",
     department: "Marketing",
     postedAt: "2026-12-08T02:37:50.712+00:00",
+  },
+
+  // ── Commure ────────────────────────────────────────────────
+  {
+    title: "Senior Product Designer",
+    company: "Commure",
+    location: "Mountain View, CA",
+    url: "https://jobs.ashbyhq.com/Commure/8134d3bd-9fcc-452a-96ed-4890a2de2e65",
+    department: "Design",
+    postedAt: "2026-11-13T22:35:39.471+00:00",
+  },
+  {
+    title: "Staff Product Designer",
+    company: "Commure",
+    location: "Mountain View, CA",
+    url: "https://jobs.ashbyhq.com/Commure/8082621e-ac9c-4391-a24e-466b55751f84",
+    department: "Design",
+    postedAt: "2026-10-20T17:18:08.836+00:00",
   },
 
   // ── Constellationsoftwareinc ───────────────────────────────
@@ -1065,6 +941,14 @@ export const jobs: Job[] = [
     url: "https://jobs.ashbyhq.com/conveo/433c46bf-4b93-46bc-8382-abb300bb7dce",
     department: "Product",
     postedAt: "2026-12-18T14:14:53.142+00:00",
+  },
+  {
+    title: "Product Experience Designer (UX) - New York",
+    company: "Conveo",
+    location: "New York",
+    url: "https://jobs.ashbyhq.com/conveo/e269989c-f1f6-4d3a-8dda-8a6d31652f6b",
+    department: "Product",
+    postedAt: "2026-12-18T15:18:30.410+00:00",
   },
 
   // ── CoreWeave ──────────────────────────────────────────────
@@ -1159,40 +1043,6 @@ export const jobs: Job[] = [
     url: "https://job-boards.greenhouse.io/dashlane/jobs/8446498",
     department: "",
     postedAt: "2026-12-04T09:56:38-05:00",
-  },
-
-  // ── Databento ──────────────────────────────────────────────
-  {
-    title: "Senior Brand Designer",
-    company: "Databento",
-    location: "Remote / San Francisco / New York / Salt Lake City",
-    url: "https://job-boards.greenhouse.io/databento/jobs/8497207",
-    department: "",
-    postedAt: "2026-12-16T19:18:48-05:00",
-  },
-  {
-    title: "Senior Design Engineer",
-    company: "Databento",
-    location: "Remote / Boston / Salt Lake City / San Francisco / New York",
-    url: "https://job-boards.greenhouse.io/databento/jobs/8406501",
-    department: "",
-    postedAt: "2026-11-20T12:25:31-05:00",
-  },
-  {
-    title: "Senior Product Designer",
-    company: "Databento",
-    location: "Remote / San Francisco / New York / Salt Lake City",
-    url: "https://job-boards.greenhouse.io/databento/jobs/8407374",
-    department: "",
-    postedAt: "2026-11-23T09:01:53-05:00",
-  },
-  {
-    title: "Visual Designer",
-    company: "Databento",
-    location: "Remote / San Francisco / New York / Salt Lake City",
-    url: "https://job-boards.greenhouse.io/databento/jobs/8302437",
-    department: "",
-    postedAt: "2026-10-19T20:33:36-04:00",
   },
 
   // ── Databricks ─────────────────────────────────────────────
@@ -1521,6 +1371,42 @@ export const jobs: Job[] = [
     postedAt: "2026-11-05T19:51:11-05:00",
   },
 
+  // ── Engramme ───────────────────────────────────────────────
+  {
+    title: "Creative Designer",
+    company: "Engramme",
+    location: "San Francisco",
+    url: "https://jobs.ashbyhq.com/engramme/6c52a19c-0a11-484f-8179-c39eb9982cc9",
+    department: "Design",
+    postedAt: "2026-10-14T18:03:34.099+00:00",
+  },
+  {
+    title: "Product & Motion Design (Co-op / extended internship)",
+    company: "Engramme",
+    location: "San Francisco",
+    url: "https://jobs.ashbyhq.com/engramme/92c1ef96-bd2c-4dee-adbf-898ba574b438",
+    department: "Design",
+    postedAt: "2026-10-15T00:46:39.317+00:00",
+  },
+
+  // ── Eragon ─────────────────────────────────────────────────
+  {
+    title: "Member of Design Staff - Creative Director",
+    company: "Eragon",
+    location: "San Francisco",
+    url: "https://jobs.ashbyhq.com/Eragon/e5ac1e53-6974-44e4-8adf-d7e2061efb04",
+    department: "Design",
+    postedAt: "2026-11-15T22:23:01.672+00:00",
+  },
+  {
+    title: "Member of Design Staff - Product Design",
+    company: "Eragon",
+    location: "San Francisco",
+    url: "https://jobs.ashbyhq.com/Eragon/42e59477-6277-408d-a2d4-67b323227a41",
+    department: "Design",
+    postedAt: "2026-10-28T01:08:10.787+00:00",
+  },
+
   // ── Evolutioniq ────────────────────────────────────────────
   {
     title: "Staff Product Designer (Agentic Platform)",
@@ -1591,14 +1477,6 @@ export const jobs: Job[] = [
     url: "https://boards.greenhouse.io/faire/jobs/8445628002?gh_jid=8445628002",
     department: "",
     postedAt: "2026-03-02T18:38:24-05:00",
-  },
-  {
-    title: "Staff Product Designer, Financial Products ",
-    company: "Faire",
-    location: "New York City, NY; San Francisco, CA",
-    url: "https://boards.greenhouse.io/faire/jobs/8940599002?gh_jid=8940599002",
-    department: "",
-    postedAt: "2026-11-12T19:04:41-05:00",
   },
 
   // ── Figma ──────────────────────────────────────────────────
@@ -1719,6 +1597,16 @@ export const jobs: Job[] = [
     postedAt: "2026-10-23T15:55:53.732Z",
   },
 
+  // ── Finout ─────────────────────────────────────────────────
+  {
+    title: "AI Design Lead",
+    company: "Finout",
+    location: "New York",
+    url: "https://jobs.ashbyhq.com/finout/faf44dd7-4109-41cf-bebf-c23873bf0503",
+    department: "Marketing",
+    postedAt: "2026-11-03T12:53:59.759+00:00",
+  },
+
   // ── Fivetran ───────────────────────────────────────────────
   {
     title: "Principal Product Designer",
@@ -1731,10 +1619,10 @@ export const jobs: Job[] = [
   {
     title: "Senior Product Design Manager",
     company: "Fivetran",
-    location: "Oakland, California, United States, AMER | Denver, Colorado, United States, AMER",
-    url: "https://www.fivetran.com/careers/job?gh_jid=7808191003",
+    location: "Denver, Colorado, United States, AMER | Oakland, California, United States, AMER",
+    url: "https://www.fivetran.com/careers/job?gh_jid=7822456003",
     department: "",
-    postedAt: "2026-07-24T13:43:46-04:00",
+    postedAt: "2026-07-30T20:43:54-04:00",
   },
   {
     title: "Senior Product Designer",
@@ -1755,10 +1643,10 @@ export const jobs: Job[] = [
   {
     title: "Staff Web Designer (Hybrid)",
     company: "Fivetran",
-    location: "USA - Austin (dbt) | Denver, Colorado, United States, AMER | USA - New York (dbt) | USA - Philadelphia (dbt)",
-    url: "https://www.fivetran.com/careers/job?gh_jid=8210558003",
+    location: "Denver, Colorado, United States, AMER | USA - Philadelphia (dbt) | USA - New York (dbt) | USA - Austin (dbt)",
+    url: "https://www.fivetran.com/careers/job?gh_jid=8207370003",
     department: "",
-    postedAt: "2026-11-20T09:43:05-05:00",
+    postedAt: "2026-11-17T12:29:33-05:00",
   },
 
   // ── Flagshippioneeringinc ──────────────────────────────────
@@ -1875,16 +1763,6 @@ export const jobs: Job[] = [
     postedAt: "2025-03-05T17:03:22-05:00",
   },
 
-  // ── Gong ───────────────────────────────────────────────────
-  {
-    title: "Learning Experience Designer",
-    company: "Gong",
-    location: "Austin | Chicago | New York City | Salt Lake City | San Francisco",
-    url: "https://job-boards.greenhouse.io/gongio/jobs/4725063006",
-    department: "",
-    postedAt: "2026-11-06T14:20:43-05:00",
-  },
-
   // ── Gumloop ────────────────────────────────────────────────
   {
     title: "Design Engineer",
@@ -1912,6 +1790,14 @@ export const jobs: Job[] = [
   },
 
   // ── Gusto ──────────────────────────────────────────────────
+  {
+    title: "Senior Staff Designer, Product Experiences",
+    company: "Gusto",
+    location: "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+    url: "https://job-boards.greenhouse.io/gusto/jobs/8111984",
+    department: "",
+    postedAt: "2026-08-14T15:27:51-04:00",
+  },
   {
     title: "Senior Staff Product Designer, Finance",
     company: "Gusto",
@@ -2015,6 +1901,14 @@ export const jobs: Job[] = [
 
   // ── Hightouch ──────────────────────────────────────────────
   {
+    title: "Forward Deployed Creative Designer",
+    company: "Hightouch",
+    location: "Remote (North America)",
+    url: "https://jobs.ashbyhq.com/hightouch-inc/d6ee0bc8-0281-493a-b658-1f7e26f6705a",
+    department: "Design",
+    postedAt: "2026-12-19T01:54:40.822+00:00",
+  },
+  {
     title: "Staff Product Designer, AI Creative Tools",
     company: "Hightouch",
     location: "Remote (North America)",
@@ -2081,34 +1975,6 @@ export const jobs: Job[] = [
     url: "https://jobs.ashbyhq.com/hud/8dc43ee3-21ad-42ba-8cf9-34fdeecfcf58",
     department: "Design & Product",
     postedAt: "2026-10-24T02:00:06.298+00:00",
-  },
-
-  // ── Isomorphiclabs ─────────────────────────────────────────
-  {
-    title: "Research Leader (Computational Drug Design), Cambridge, MA",
-    company: "Isomorphiclabs",
-    location: "Cambridge, MA",
-    url: "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6140838004",
-    department: "",
-    postedAt: "2026-08-28T14:57:54-04:00",
-  },
-  {
-    title: "Research Leader / Senior Scientist (Medicinal Drug Design), Cambridge, MA",
-    company: "Isomorphiclabs",
-    location: "Cambridge, MA",
-    url: "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6140839004",
-    department: "",
-    postedAt: "2026-08-11T11:18:15-04:00",
-  },
-
-  // ── Iterable ───────────────────────────────────────────────
-  {
-    title: "Lead Brand Designer",
-    company: "Iterable",
-    location: "REMOTE - US",
-    url: "https://jobs.ashbyhq.com/iterable/90edc0f7-a67e-461e-bc18-2a5c3329d00b",
-    department: "Marketing",
-    postedAt: "2026-10-28T19:17:03.860+00:00",
   },
 
   // ── Jazzx ──────────────────────────────────────────────────
@@ -2257,6 +2123,16 @@ export const jobs: Job[] = [
     postedAt: "2026-04-23T21:39:39.618+00:00",
   },
 
+  // ── Livex ──────────────────────────────────────────────────
+  {
+    title: "Senior Product Designer",
+    company: "Livex",
+    location: "Palo Alto",
+    url: "https://jobs.ashbyhq.com/livex/ffe2dc21-4691-4a30-ac1f-695089d41f58",
+    department: "Design",
+    postedAt: "2026-11-17T23:25:35.045+00:00",
+  },
+
   // ── Lovable ────────────────────────────────────────────────
   {
     title: "Staff / Principal Product Designer",
@@ -2265,6 +2141,32 @@ export const jobs: Job[] = [
     url: "https://jobs.ashbyhq.com/lovable/5635b88f-a361-4f5f-8209-ca343a003947",
     department: "EPD",
     postedAt: "2026-04-15T09:33:02.896+00:00",
+  },
+
+  // ── Map ────────────────────────────────────────────────────
+  {
+    title: "Designer ",
+    company: "Map",
+    location: "Copenhagen, Denmark",
+    url: "https://job-boards.greenhouse.io/map/jobs/8988098002",
+    department: "",
+    postedAt: "2026-12-16T05:23:08-05:00",
+  },
+  {
+    title: "Senior Visual & Creative Tech Designer",
+    company: "Map",
+    location: "Copenhagen, Denmark",
+    url: "https://job-boards.greenhouse.io/map/jobs/8988236002",
+    department: "",
+    postedAt: "2026-12-17T07:08:55-05:00",
+  },
+  {
+    title: "UX Designer ",
+    company: "Map",
+    location: "Copenhagen, Capital Region, Denmark",
+    url: "https://job-boards.greenhouse.io/map/jobs/8988233002",
+    department: "",
+    postedAt: "2026-12-17T07:22:34-05:00",
   },
 
   // ── Mendix ─────────────────────────────────────────────────
@@ -2311,6 +2213,40 @@ export const jobs: Job[] = [
     url: "https://job-boards.greenhouse.io/microsoftcorporation/jobs/4418347009",
     department: "",
     postedAt: "2026-09-23T14:29:06-04:00",
+  },
+
+  // ── Mindtickle ─────────────────────────────────────────────
+  {
+    title: "Lead Design Engineer",
+    company: "Mindtickle",
+    location: "Pune, Maharashtra",
+    url: "https://jobs.lever.co/mindtickle/a2bc1371-eade-465a-a017-46c746742baa",
+    department: "Design",
+    postedAt: "2026-04-17T05:39:56.033Z",
+  },
+  {
+    title: "Lead Product Designer",
+    company: "Mindtickle",
+    location: "Bengaluru, Karnataka",
+    url: "https://jobs.lever.co/mindtickle/729831a1-3b5d-42b1-8fae-de4ee21a1dc4",
+    department: "Design",
+    postedAt: "2026-10-06T15:38:32.011Z",
+  },
+  {
+    title: "Senior Graphic Designer",
+    company: "Mindtickle",
+    location: "Pune, Maharashtra",
+    url: "https://jobs.lever.co/mindtickle/af7eca69-e4cf-4eda-a17e-430d44af5be0",
+    department: "CaaS",
+    postedAt: "2026-12-16T05:41:48.538Z",
+  },
+  {
+    title: "Senior Product Designer",
+    company: "Mindtickle",
+    location: "Bengaluru, Karnataka",
+    url: "https://jobs.lever.co/mindtickle/d22d1e61-9a11-4e19-ae78-2f170efbb0c2",
+    department: "Design",
+    postedAt: "2026-10-06T15:33:32.997Z",
   },
 
   // ── Mixpanel ───────────────────────────────────────────────
@@ -2367,6 +2303,16 @@ export const jobs: Job[] = [
     url: "https://jobs.ashbyhq.com/Nash/f113934d-7ef9-4013-80df-a21f1fceac20",
     department: "Marketing & Growth",
     postedAt: "2026-11-18T08:05:39.057+00:00",
+  },
+
+  // ── Neighbor ───────────────────────────────────────────────
+  {
+    title: "UX Designer (Junior, Mid and Senior Level Opportunities Available)",
+    company: "Neighbor",
+    location: "Lehi, UT",
+    url: "https://jobs.lever.co/neighbor/0675efab-252a-49ea-931c-664bf9e49b7f",
+    department: "Product & Design",
+    postedAt: "2026-10-16T23:08:07.924Z",
   },
 
   // ── Netic ──────────────────────────────────────────────────
@@ -2482,14 +2428,6 @@ export const jobs: Job[] = [
     department: "",
     postedAt: "2026-12-15T09:23:34-05:00",
   },
-  {
-    title: "Staff UX Designer",
-    company: "Okta",
-    location: "Bengaluru",
-    url: "https://www.okta.com/company/careers/job-listing/?gh_jid=8232605",
-    department: "",
-    postedAt: "2026-09-25T04:20:35-04:00",
-  },
 
   // ── Okx ────────────────────────────────────────────────────
   {
@@ -2597,6 +2535,14 @@ export const jobs: Job[] = [
     url: "https://jobs.ashbyhq.com/openai/402b4466-0318-4e4e-ae0e-16c12dc4d982",
     department: "Research",
     postedAt: "2026-12-10T16:04:28.535+00:00",
+  },
+  {
+    title: "Content Designer",
+    company: "OpenAI",
+    location: "San Francisco",
+    url: "https://jobs.ashbyhq.com/openai/3942de32-739a-409a-841c-828af04bad83",
+    department: "Product Design",
+    postedAt: "2026-12-18T19:22:37.829+00:00",
   },
   {
     title: "Design Engineer, Electrical & Mechanical Power Generation",
@@ -2781,6 +2727,16 @@ export const jobs: Job[] = [
     postedAt: "2026-10-04T22:27:08.379+00:00",
   },
 
+  // ── Patlytics ──────────────────────────────────────────────
+  {
+    title: "Senior Product Designer",
+    company: "Patlytics",
+    location: "New York",
+    url: "https://jobs.ashbyhq.com/patlytics/333871fd-3713-4181-b4b1-523ba4290aba",
+    department: "EPD",
+    postedAt: "2026-07-17T21:34:45.148+00:00",
+  },
+
   // ── Payward ────────────────────────────────────────────────
   {
     title: "Staff Product Designer - AI Products",
@@ -2931,16 +2887,6 @@ export const jobs: Job[] = [
     postedAt: "2026-11-16T22:55:19.048+00:00",
   },
 
-  // ── Pointone ───────────────────────────────────────────────
-  {
-    title: "Brand Designer",
-    company: "Pointone",
-    location: "New York City",
-    url: "https://jobs.ashbyhq.com/PointOne/5d4ba03a-0078-47ed-a081-15c63e67a8a7",
-    department: "GTM",
-    postedAt: "2026-09-30T13:25:09.843+00:00",
-  },
-
   // ── Propel ─────────────────────────────────────────────────
   {
     title: "Senior Director of Design",
@@ -2989,16 +2935,6 @@ export const jobs: Job[] = [
     postedAt: "2026-10-29T00:03:48.274+00:00",
   },
 
-  // ── Quartermaster ──────────────────────────────────────────
-  {
-    title: "Brand Designer",
-    company: "Quartermaster",
-    location: "Arlington, VA",
-    url: "https://jobs.ashbyhq.com/quartermaster/8d6919a8-e89b-4a5f-bd2b-267cfe5d021a",
-    department: "Brand & Marketing",
-    postedAt: "2026-12-09T15:08:28.159+00:00",
-  },
-
   // ── Ramp ───────────────────────────────────────────────────
   {
     title: "Creative Director - Campaigns",
@@ -3015,14 +2951,6 @@ export const jobs: Job[] = [
     url: "https://jobs.ashbyhq.com/ramp/78b98c66-af59-4fa8-a5ae-d8af8d737976",
     department: "Design",
     postedAt: "2026-06-08T20:49:17.168+00:00",
-  },
-  {
-    title: "Principal Brand Designer",
-    company: "Ramp",
-    location: "New York, NY (HQ)",
-    url: "https://jobs.ashbyhq.com/ramp/72c3ef8f-e390-4ee1-9c0d-83b7b616ee17",
-    department: "Design",
-    postedAt: "2026-09-25T21:05:27.698+00:00",
   },
   {
     title: "Principal Product Designer, Design Systems Lead",
@@ -3091,6 +3019,16 @@ export const jobs: Job[] = [
     postedAt: "2026-11-24T02:00:57.254+00:00",
   },
 
+  // ── Reddit ─────────────────────────────────────────────────
+  {
+    title: "Staff Product Designer, Presence",
+    company: "Reddit",
+    location: "Remote - United States",
+    url: "https://job-boards.greenhouse.io/reddit/jobs/8120566",
+    department: "",
+    postedAt: "2026-08-10T18:01:06-04:00",
+  },
+
   // ── Reevo ──────────────────────────────────────────────────
   {
     title: "Builder - Brand & Motion Designer (Contract)",
@@ -3133,6 +3071,40 @@ export const jobs: Job[] = [
     url: "https://jobs.ashbyhq.com/render/05215536-110a-4c96-a03f-a4568c2176dc",
     department: "Product & Design",
     postedAt: "2026-10-22T22:44:42.281+00:00",
+  },
+
+  // ── Revel ──────────────────────────────────────────────────
+  {
+    title: "Graphic Designer, Brand ",
+    company: "Revel",
+    location: "Los Angeles",
+    url: "https://jobs.ashbyhq.com/revel/0bf52378-10f9-4b3d-a66e-9d043766a94c",
+    department: "Marketing",
+    postedAt: "2026-08-24T22:21:50.583+00:00",
+  },
+  {
+    title: "Graphic Designer, Merchandise & Swag",
+    company: "Revel",
+    location: "Los Angeles",
+    url: "https://jobs.ashbyhq.com/revel/dd66d933-e4ea-4114-8e0f-154ff233e79d",
+    department: "Marketing",
+    postedAt: "2026-10-23T16:44:40.684+00:00",
+  },
+  {
+    title: "Lead Graphic Designer",
+    company: "Revel",
+    location: "Los Angeles",
+    url: "https://jobs.ashbyhq.com/revel/c7358202-2627-4914-9d8b-96d5f16f50e3",
+    department: "Marketing",
+    postedAt: "2026-10-07T18:51:21.380+00:00",
+  },
+  {
+    title: "Senior Product Designer",
+    company: "Revel",
+    location: "Los Angeles",
+    url: "https://jobs.ashbyhq.com/revel/4d919364-ac46-41fe-967d-2cd290bbec15",
+    department: "Product",
+    postedAt: "2026-09-23T19:40:40.940+00:00",
   },
 
   // ── Robinhood ──────────────────────────────────────────────
@@ -3179,10 +3151,10 @@ export const jobs: Job[] = [
   {
     title: "Senior Product Designer",
     company: "Robinhood",
-    location: "Menlo Park, CA | New York, NY",
-    url: "https://boards.greenhouse.io/robinhood/jobs/8469765?t=gh_src=&gh_jid=8469765",
+    location: "New York, NY | Menlo Park, CA",
+    url: "https://boards.greenhouse.io/robinhood/jobs/8469741?t=gh_src=&gh_jid=8469741",
     department: "",
-    postedAt: "2026-12-09T14:07:43-05:00",
+    postedAt: "2026-12-09T14:05:55-05:00",
   },
   {
     title: "Senior Product Designer, Banking",
@@ -3236,14 +3208,6 @@ export const jobs: Job[] = [
   },
 
   // ── Runway ─────────────────────────────────────────────────
-  {
-    title: "Research, Motion Designer",
-    company: "Runway",
-    location: "Remote",
-    url: "https://jobs.ashbyhq.com/runway-ml/08647ea7-af95-42cc-9e41-5cedba9c839e",
-    department: "Runway Labs",
-    postedAt: "2026-11-25T15:40:06.267+00:00",
-  },
   {
     title: "Sr./Staff Product Designer",
     company: "Runway",
@@ -3485,24 +3449,6 @@ export const jobs: Job[] = [
     postedAt: "2026-05-15T23:00:57.287+00:00",
   },
 
-  // ── Siftstack ──────────────────────────────────────────────
-  {
-    title: "Brand Designer",
-    company: "Siftstack",
-    location: "San Francisco, CA | Marina Del Rey, CA",
-    url: "https://jobs.ashbyhq.com/siftstack/3e25ea4e-3f74-4296-90f9-3b0a6bc717e0",
-    department: "Marketing",
-    postedAt: "2026-11-19T19:26:14.041+00:00",
-  },
-  {
-    title: "Senior Brand Designer",
-    company: "Siftstack",
-    location: "Marina Del Rey, CA | San Francisco, CA",
-    url: "https://jobs.ashbyhq.com/siftstack/cfbe4664-7d4d-4112-8add-d71f1df8cb4d",
-    department: "Marketing",
-    postedAt: "2026-11-19T19:27:29.507+00:00",
-  },
-
   // ── Sigma Computing ────────────────────────────────────────
   {
     title: "Product Design Graduate Intern (Summer 2027)",
@@ -3554,9 +3500,9 @@ export const jobs: Job[] = [
     title: "BAW Filter Design Engineer (Starlink/Akoustis)",
     company: "Spacex",
     location: "Bastrop, TX",
-    url: "https://boards.greenhouse.io/spacex/jobs/8967719002?gh_jid=8967719002",
+    url: "https://boards.greenhouse.io/spacex/jobs/8662103002?gh_jid=8662103002",
     department: "",
-    postedAt: "2026-12-14T10:50:34-05:00",
+    postedAt: "2026-08-03T10:21:37-04:00",
   },
   {
     title: "CMF Designer - Color, Material, and Finish (Starlink)",
@@ -3649,10 +3595,10 @@ export const jobs: Job[] = [
   {
     title: "Physical Design Engineer (Silicon Engineering)",
     company: "Spacex",
-    location: "Austin, TX | Irvine, CA | Palo Alto, CA",
-    url: "https://boards.greenhouse.io/spacex/jobs/8800765002?gh_jid=8800765002",
+    location: "Palo Alto, CA | Austin, TX | Irvine, CA",
+    url: "https://boards.greenhouse.io/spacex/jobs/8800800002?gh_jid=8800800002",
     department: "",
-    postedAt: "2026-09-11T11:23:08-04:00",
+    postedAt: "2026-09-11T11:23:12-04:00",
   },
   {
     title: "Rack Design Engineer (Starmind)",
@@ -3681,10 +3627,10 @@ export const jobs: Job[] = [
   {
     title: "RFIC Layout Designer (RFIC Engineering)",
     company: "Spacex",
-    location: "Redmond, WA | Palo Alto, CA | Irvine, CA",
-    url: "https://boards.greenhouse.io/spacex/jobs/8642052002?gh_jid=8642052002",
+    location: "Palo Alto, CA | Irvine, CA | Redmond, WA",
+    url: "https://boards.greenhouse.io/spacex/jobs/8642055002?gh_jid=8642055002",
     department: "",
-    postedAt: "2026-07-21T12:28:15-04:00",
+    postedAt: "2026-07-21T12:28:29-04:00",
   },
   {
     title: "RFIC Layout Designer (Starshield Silicon)",
@@ -3809,10 +3755,10 @@ export const jobs: Job[] = [
   {
     title: "Sr. RFIC Layout Designer (RFIC Engineering)",
     company: "Spacex",
-    location: "Palo Alto, CA | Irvine, CA | Redmond, WA",
-    url: "https://boards.greenhouse.io/spacex/jobs/8642096002?gh_jid=8642096002",
+    location: "Redmond, WA | Palo Alto, CA | Irvine, CA",
+    url: "https://boards.greenhouse.io/spacex/jobs/8642095002?gh_jid=8642095002",
     department: "",
-    postedAt: "2026-07-21T11:19:46-04:00",
+    postedAt: "2026-07-21T11:17:43-04:00",
   },
   {
     title: "Sr. RFIC Layout Designer (Starshield Silicon)",
@@ -3833,10 +3779,10 @@ export const jobs: Job[] = [
   {
     title: "Sr. SOC/ASIC Physical Design Engineer (Silicon)",
     company: "Spacex",
-    location: "Austin, TX | Palo Alto, CA | Irvine, CA",
-    url: "https://boards.greenhouse.io/spacex/jobs/8977562002?gh_jid=8977562002",
+    location: "Palo Alto, CA | Irvine, CA | Austin, TX",
+    url: "https://boards.greenhouse.io/spacex/jobs/8977565002?gh_jid=8977565002",
     department: "",
-    postedAt: "2026-12-08T21:46:25-05:00",
+    postedAt: "2026-12-08T21:46:29-05:00",
   },
   {
     title: "Sr. Spaceport Designer, Architect (Starbase Development)",
@@ -3845,6 +3791,14 @@ export const jobs: Job[] = [
     url: "https://boards.greenhouse.io/spacex/jobs/8973210002?gh_jid=8973210002",
     department: "",
     postedAt: "2026-12-08T10:31:42-05:00",
+  },
+  {
+    title: "Sr. Tooling Design Engineer, Investment Casting",
+    company: "Spacex",
+    location: "Bastrop, TX",
+    url: "https://boards.greenhouse.io/spacex/jobs/8991332002?gh_jid=8991332002",
+    department: "",
+    postedAt: "2026-12-18T18:26:00-05:00",
   },
   {
     title: "Sr. Tooling Designer, Injection Molding",
@@ -4061,6 +4015,16 @@ export const jobs: Job[] = [
     postedAt: "2026-12-04T11:45:13.860Z",
   },
 
+  // ── Thinkingmachines ───────────────────────────────────────
+  {
+    title: "Model Designer",
+    company: "Thinkingmachines",
+    location: "San Francisco",
+    url: "https://jobs.ashbyhq.com/ThinkingMachines/325bd679-8b8b-4ba4-9155-73f3ed66401b",
+    department: "Research",
+    postedAt: "2026-09-30T23:24:32.899+00:00",
+  },
+
   // ── Together AI ────────────────────────────────────────────
   {
     title: "Lead Product Designer",
@@ -4163,16 +4127,6 @@ export const jobs: Job[] = [
     url: "https://job-boards.greenhouse.io/understood/jobs/8951342002",
     department: "",
     postedAt: "2026-11-19T08:54:06-05:00",
-  },
-
-  // ── Universalagi ───────────────────────────────────────────
-  {
-    title: "Designer",
-    company: "Universalagi",
-    location: "San Francisco",
-    url: "https://jobs.ashbyhq.com/universalagi/47a8512a-6257-4c2b-bfb0-60f85a973c4f",
-    department: "GTM",
-    postedAt: "2026-09-04T03:16:36.076+00:00",
   },
 
   // ── Uptimeai ───────────────────────────────────────────────
@@ -4319,48 +4273,6 @@ export const jobs: Job[] = [
     postedAt: "2026-07-27T19:19:11-04:00",
   },
 
-  // ── Whoop ──────────────────────────────────────────────────
-  {
-    title: "Art Director, Brand Creative",
-    company: "Whoop",
-    location: "Boston, MA",
-    url: "https://jobs.ashbyhq.com/whoop/64864564-14fc-47d7-868f-2c450c0795cd",
-    department: "Creative",
-    postedAt: "2026-12-01T19:39:34.508+00:00",
-  },
-  {
-    title: "Product Designer II, Design Systems",
-    company: "Whoop",
-    location: "Boston, MA",
-    url: "https://jobs.ashbyhq.com/whoop/6bdedb09-8a08-49d7-925e-54d83f431d1b",
-    department: "Product",
-    postedAt: "2026-10-26T21:09:14.535+00:00",
-  },
-  {
-    title: "Retail Experience Design Specialist II",
-    company: "Whoop",
-    location: "Boston, MA",
-    url: "https://jobs.ashbyhq.com/whoop/ede6f6c2-ddec-4769-a2a4-b712e72339fe",
-    department: "Industrial Design",
-    postedAt: "2026-10-30T18:39:27.537+00:00",
-  },
-  {
-    title: "Senior Designer, Brand Creative",
-    company: "Whoop",
-    location: "Boston, MA",
-    url: "https://jobs.ashbyhq.com/whoop/d561dccf-d922-4383-917e-aa52bb36a530",
-    department: "Creative",
-    postedAt: "2026-12-01T19:42:54.936+00:00",
-  },
-  {
-    title: "Senior Industrial Design, Lead",
-    company: "Whoop",
-    location: "Boston, MA",
-    url: "https://jobs.ashbyhq.com/whoop/02584ffc-aac0-4c83-8c31-3f5f60ebe01d",
-    department: "Industrial Design",
-    postedAt: "2026-07-20T17:56:37.916+00:00",
-  },
-
   // ── Wisdom ─────────────────────────────────────────────────
   {
     title: "Design Lead - Bangalore, India",
@@ -4389,40 +4301,6 @@ export const jobs: Job[] = [
     postedAt: "2026-07-02T01:57:33.635+00:00",
   },
 
-  // ── Woven by Toyota ────────────────────────────────────────
-  {
-    title: "Embedded SWE, AD/ADAS Architecture Design",
-    company: "Woven by Toyota",
-    location: "Tokyo",
-    url: "https://jobs.lever.co/woven-by-toyota/6ae289c2-cdbf-4239-8434-be8d2a70a05f",
-    department: "Feature Integration",
-    postedAt: "2026-08-18T05:35:15.946Z",
-  },
-  {
-    title: "Robotics Electrical System Design Engineer, Robot PF Hardware (Internship)",
-    company: "Woven by Toyota",
-    location: "Tokyo",
-    url: "https://jobs.lever.co/woven-by-toyota/0ce631a1-63bd-4b02-9f53-ff2a0805cef6",
-    department: "Woven City Management",
-    postedAt: "2026-12-17T06:26:39.996Z",
-  },
-  {
-    title: "UX/UI Designer, Mobility City Development",
-    company: "Woven by Toyota",
-    location: "Tokyo",
-    url: "https://jobs.lever.co/woven-by-toyota/15f963cc-01ef-4d41-921d-588050456599",
-    department: "Woven City Management",
-    postedAt: "2026-12-14T04:48:17.288Z",
-  },
-  {
-    title: "UX/UIデザイナー・Mobility City Development",
-    company: "Woven by Toyota",
-    location: "東京都中央区",
-    url: "https://jobs.lever.co/woven-by-toyota/9646ff39-30de-41db-ae17-beae9f17e2c8",
-    department: "Woven City Management",
-    postedAt: "2026-12-14T05:03:11.522Z",
-  },
-
   // ── Writer ─────────────────────────────────────────────────
   {
     title: "Design engineer (US)",
@@ -4431,26 +4309,6 @@ export const jobs: Job[] = [
     url: "https://jobs.ashbyhq.com/WRITER/790a5187-c304-496c-9d45-2028815649a4",
     department: "Engineering, product & design",
     postedAt: "2026-12-16T23:37:17.435+00:00",
-  },
-
-  // ── Xometry ────────────────────────────────────────────────
-  {
-    title: "Senior Product Designer",
-    company: "Xometry",
-    location: "Buenos Aires, Argentina",
-    url: "https://job-boards.greenhouse.io/xometry/jobs/5281775007",
-    department: "",
-    postedAt: "2026-11-02T13:52:14-05:00",
-  },
-
-  // ── Xpansiv ────────────────────────────────────────────────
-  {
-    title: "Product Designer (UX/UI)",
-    company: "Xpansiv",
-    location: "Chandigarh",
-    url: "https://jobs.lever.co/Xpansiv%20/61f1ad59-513b-4dd0-97e6-b5d8eb7a968b",
-    department: "Formbay",
-    postedAt: "2026-12-07T11:21:52.221Z",
   },
 
   // ── Yaklabs ────────────────────────────────────────────────
